@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Resume Builder</h1>
+        <div class="builder">
+            <form id="resume-form">
+                <label>Name: <input type="text" id="name" placeholder="Your Name"></label>
+                <label>Email: <input type="email" id="email" placeholder="your@email.com"></label>
+                <label>Phone: <input type="tel" id="phone" placeholder="123-456-7890"></label>
+                <label>Skills: <textarea id="skills" placeholder="List your skills"></textarea></label>
+                <label>Experience: <textarea id="experience" placeholder="Your work experience"></textarea></label>
+                <label>Education: <textarea id="education" placeholder="Your education"></textarea></label>
+            </form>
+        </div>
+        <div class="preview">
+            <h2>Resume Preview</h2>
+            <div id="resume-preview">
+                <h3 id="preview-name"></h3>
+                <p id="preview-email"></p>
+                <p id="preview-phone"></p>
+                <h4>Skills</h4>
+                <p id="preview-skills"></p>
+                <h4>Experience</h4>
+                <p id="preview-experience"></p>
+                <h4>Education</h4>
+                <p id="preview-education"></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

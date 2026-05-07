@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #f4f4f4;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.builder, .preview {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.builder {
+    float: left;
+    width: 45%;
+    margin-right: 5%;
+}
+
+.preview {
+    float: right;
+    width: 45%;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+textarea {
+    height: 80px;
+}
+
+#resume-preview {
+    line-height: 1.6;
+}
+
+#resume-preview h3, #resume-preview h4 {
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .builder, .preview {
+        float: none;
+        width: 100%;
+        margin-right: 0;
+    }
+}
